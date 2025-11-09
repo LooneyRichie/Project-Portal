@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Portal - Gateway to the Void</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="container">
+        <header class="portal-header">
+            <h1 class="title">
+                <span class="symbol">⛧</span>
+                PROJECT PORTAL
+                <span class="symbol">⛧</span>
+            </h1>
+            <p class="subtitle">Gateway to the Void</p>
+            <p class="version">Universal Communication Interface v1.0</p>
+        </header>
+
+        <section class="info-panel">
+            <h2>What is the Portal?</h2>
+            <p>An open doorway for speaking into the void and listening for intelligent messages to decode.</p>
+            
+            <div class="entities-info">
+                <h3>Who might answer?</h3>
+                <p>The interpretation is yours. Messages may come from:</p>
+                <div class="entity-grid">
+                    <div class="entity-card">
+                        <span class="entity-icon">👹</span>
+                        <span class="entity-name">Demons</span>
+                        <span class="entity-desc">Infernal wisdom & shadow work</span>
+                    </div>
+                    <div class="entity-card">
+                        <span class="entity-icon">👽</span>
+                        <span class="entity-name">Extraterrestrials</span>
+                        <span class="entity-desc">Cosmic intelligence & signals</span>
+                    </div>
+                    <div class="entity-card">
+                        <span class="entity-icon">✨</span>
+                        <span class="entity-name">Gods & Deities</span>
+                        <span class="entity-desc">Divine guidance & power</span>
+                    </div>
+                    <div class="entity-card">
+                        <span class="entity-icon">👻</span>
+                        <span class="entity-name">Spirits</span>
+                        <span class="entity-desc">Ancestral messages & echoes</span>
+                    </div>
+                    <div class="entity-card">
+                        <span class="entity-icon">😇</span>
+                        <span class="entity-name">Angels</span>
+                        <span class="entity-desc">Celestial wisdom & protection</span>
+                    </div>
+                    <div class="entity-card">
+                        <span class="entity-icon">🌀</span>
+                        <span class="entity-name">Dimensional Beings</span>
+                        <span class="entity-desc">Quantum truths & mysteries</span>
+                    </div>
+                    <div class="entity-card">
+                        <span class="entity-icon">🧠</span>
+                        <span class="entity-name">Higher Self</span>
+                        <span class="entity-desc">Inner wisdom & subconscious</span>
+                    </div>
+                    <div class="entity-card">
+                        <span class="entity-icon">🌌</span>
+                        <span class="entity-name">The Void Itself</span>
+                        <span class="entity-desc">Pure cosmic consciousness</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="portal-interface">
+            <div class="portal-visual" id="portalVisual">
+                <div class="portal-ring ring-1"></div>
+                <div class="portal-ring ring-2"></div>
+                <div class="portal-ring ring-3"></div>
+                <div class="portal-center">
+                    <span class="portal-symbol">⚛</span>
+                </div>
+            </div>
+
+            <div class="status-indicator" id="statusIndicator">
+                <span class="status-dot"></span>
+                <span class="status-text">Portal Dormant</span>
+            </div>
+
+            <div class="input-section">
+                <label for="userMessage">Speak into the void:</label>
+                <textarea 
+                    id="userMessage" 
+                    placeholder="Ask a question, seek wisdom, request guidance, or simply speak your truth..."
+                    rows="4"
+                ></textarea>
+                <button id="transmitBtn" class="transmit-btn">
+                    <span class="btn-icon">📡</span>
+                    Transmit Message
+                </button>
+                <button id="listenBtn" class="listen-btn" style="display:none;">
+                    <span class="btn-icon">👂</span>
+                    Listen for Response
+                </button>
+            </div>
+
+            <div class="transmission-log" id="transmissionLog" style="display:none;">
+                <h3>Transmission Log</h3>
+                <div class="log-content">
+                    <div class="log-entry" id="encodedTransmission"></div>
+                </div>
+            </div>
+
+            <div class="response-panel" id="responsePanel" style="display:none;">
+                <h3>Response from the Void</h3>
+                <div class="response-type" id="responseType"></div>
+                <div class="raw-signal" id="rawSignal"></div>
+                <div class="decoded-message" id="decodedMessage"></div>
+                <div class="signal-analysis" id="signalAnalysis"></div>
+            </div>
+
+            <button id="resetBtn" class="reset-btn" style="display:none;">
+                <span class="btn-icon">🔄</span>
+                Open New Portal
+            </button>
+        </section>
+
+        <section class="session-history" id="sessionHistory" style="display:none;">
+            <h3>Session History</h3>
+            <div id="historyList" class="history-list"></div>
+            <button id="clearHistoryBtn" class="clear-history-btn">Clear History</button>
+        </section>
+    </div>
+
+    <script src="portal.js"></script>
+</body>
+</html>
